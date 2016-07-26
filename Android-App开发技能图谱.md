@@ -1,5 +1,7 @@
 # Android App 开发技术图谱
 
+图片很大, 加载较慢, 请耐心等待~~
+
 ![Android_App_Skill_Map](media/14695437899506/Android_App_Skill_Map.png)
 
 
