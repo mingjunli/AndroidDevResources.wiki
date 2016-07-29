@@ -1,354 +1,295 @@
 # Android App 开发技术图谱
 
-图片很大, 加载较慢, 请耐心等待~~
-
 ![Android_App_Skill_Map](media/14695437899506/Android_App_Skill_Map.png)
 
-
-## 操作系统
+## 1. 操作系统
 
 ### Windows/MacOSX/Linux
 
-## 编程语言
+## 2. 编程语言
 
-### Java
+ * Java
+ * HTML/JS (Hybrid/Web App)
+ * C/C++ (NDK)
+ * SQL (DB)
+ * Kotlin
 
-### HTML/JS (Hybrid/Web App)
+## 3. 开发工具
 
-### C/C++ (NDK)
+### 3.1 IDE
 
-### SQL (DB)
+ * Android Studio
+ * Eclipse
 
-### Kotlin
+### 3.2 调试工具
 
-## 开发工具
+#### 3.2.1 网络调试
 
-### IDE
+* Charles
+* Wireshark
+* Fiddler
+* tcpdump
+* Paw/Postman
 
-#### Android Studio
+#### 3.2.2 内存分析
 
-#### Eclipse
+* monitor
+* MAT
 
-### 调试工具
+#### 3.2.3 Android tools
 
-#### 网络调试
+* adb
+* draw9patch
+* hierarchyviewer
+* uiautomatorviewer
 
-- Charles
+### 3.3 版本管理
 
-- Wireshark
+#### 3.3.1 Git
 
-- Fiddler
+* Git命令
+* Github/GitLab
 
-- tcpdump
+#### 3.3.2 SVN
 
-- Paw/Postman
+### 3.4 CodeReview
 
-#### 内存分析
+* Gerrit
+* Github pull request
 
-- monitor
+### 3.5 Bug/任务管理
 
-- MAT
+* Redmine
+* JIRA
+* Bugzilla
+* Teambition
+* Tower
 
-#### DDMS/adb
+### 3.6 编译工具
 
-### 版本管理
+* Gradle
 
-#### Git
+### 3.7 持续集成
 
-- Git命令
+* Jenkins
+* Travis CI
 
-- Github/GitLab
+### 3.8 应用分发
 
-#### SVN
-
-### CodeReview
-
-#### Gerrit
-
-#### Github pull request
-
-### Bug/任务管理
-
-#### Redmine
-
-#### JIRA
-
-#### Bugzilla
-
-#### Teambition
-
-#### Tower
-
-### 编译工具
-
-#### Gradle
-
-### 持续集成
-
-#### Jenkins
-
-#### Travis CI
-
-### 应用分发
-
-#### 蒲公英
-
-#### fir.im
+* 蒲公英
+* fir.im
 
 ------
 
-## App基础
+## 1. App基础
 
-### 基本组件
+### 1.1 基本组件
 
-#### Activity
+* Activity
+* Service
+* Content Provider
+* Broadcast Receiver
+* Intent/Intent Filter
+* App Manifest File
 
-#### Service
+### 1.2 UI
 
-#### Content Provider
+* Layouts
+* Widgets
+* Resources
+* Animations
+* 设备适配
 
-#### Broadcast Receiver
+### 1.3 Connectivity
 
-#### Intent/Intent Filter
+* WiFi
+* Mobile网络
+* 网络状态监听
 
-#### App Manifest File
+### 1.4 MultiMedia
 
-### UI
+* Audio/Video
+* Camera/Gallery
 
-#### Layouts
+### 1.5 GPS&Location&Map
 
-#### Widgets
+#### 1.5.1 系统定位
 
-#### Resources
-
-#### Animations
-
-#### 设备适配
-
-### Connectivity
-
-#### WiFi
-
-#### Mobile网络
-
-#### 网络状态监听
-
-### MultiMedia
-
-#### Audio/Video
-
-#### Camera/Gallery
-
-### GPS&Location&Map
-
-#### GPS定位
+* GPS定位
+* Network定位
 
 #### 3rd Map定位
 
-- 百度Map
+* 百度Map
+* 高德Map
 
-- 高德Map
+## 2. App进阶
 
-## App进阶
+### 2.1 Process&Thread
 
-### Process&Thread
+#### 2.1.1 Process
 
-#### Process
+* Linux进程
+* App进程原理
 
-- Linux进程
+#### 2.1.2 AIDL
 
-- App进程原理
+* 实现方式
+* 原理
 
-#### AIDL
+#### 2.1.3 Handler/Looper/MQ/Thread
 
-- 实现方式
+#### 2.1.4 Loader
 
-- 原理
+#### 2.1.5 AsyncTask
 
-#### Handler/Looper/MQ/Thread
+### 2.2 性能优化
 
-#### Loader
+#### 2.2.1 ANR
 
-#### AsyncTask
+#### 2.2.2 布局层级性能优化
 
-### 性能优化
+### 2.3 内存优化
 
-#### ANR
+#### 2.3.1 内存检测工具
 
-#### 布局层级性能优化
+#### 2.3.2 内存分析工具
 
-### 内存优化
+#### 2.3.3 Bitmap优化
 
-#### 内存检测工具
+#### 2.3.4 内存泄露查找及分析
 
-#### 内存分析工具
+### 2.5 网络优化
 
-#### Bitmap优化
+#### 2.5.1 API优化
 
-#### 内存泄露查找及分析
+#### 2.5.2 低网速下优化
 
-### 网络优化
+#### 2.5.3 流量使用优化
 
-#### API优化
+* 判断当前网络类型
+* 使用缓存
 
-#### 低网速下优化
+### 2.6 单元测试
 
-#### 流量使用优化
+## 3. App高级
 
-- 判断当前网络类型
+### 3.1 相关原理熟悉
 
-- 使用缓存
+#### 3.1.1 Activity
 
-### 单元测试
+* 启动流程
+* 生命周期回调原理
+* 与View/Window的关系
+* 与Fragment的关系
 
-## App高级
+#### 3.1.2 View/Window
 
-### 相关原理熟悉
+* View/Window关系
+* View渲染
+* View事件分发处理流程
 
-#### Activity
+#### 3.1.3 编译打包
 
-- 启动流程
+* 编译打包原理
+* 逆向工程分析
+* 热修复
 
-- 生命周期回调原理
+### 3.2 Hybrid App
 
-- 与View/Window的关系
+#### 3.2.1 与Native App的异同
 
-- 与Fragment的关系
+#### 3.2.2 主流框架
 
-#### View/Window
+* PhoneGap
+* ionic
+* React Native
 
-- View/Window关系
+### 3.3 架构能力
 
-- View渲染
+#### 3.3.1 架构
 
-- View事件分发处理流程
+* MVC
+* MVP
+* MVVM
+* Flux
+* Clean Architecture
 
-#### 编译打包
+#### 3.3.2 App框架
 
-- 编译打包原理
+* 分包
+* 分层
 
-- 逆向工程分析
+#### 3.3.3 设计模式
 
-- 热修复
+* OOD原则
+* 常用设计模式运用
 
-### Hybrid App
+### 3.4 ART&Dalvik
 
-#### 与Native App的异同
+* AOT compilation
+* GC
+* Bytecode&.Dex
 
-#### 主流框架
+### 3.5 自动化测试
 
-- PhoneGap
+* monkey/monkey runner
+* UIAutomator
+* Espresso
+* Robotium
 
-- ionic
+## 4. 扩展学习
 
-- React Native
+### 4.1 响应式编程
 
-### 架构能力
+#### 4.1.1 Rx
 
-#### 架构
+* RxJava
+* RxAndroid
+* RxBinding
 
-- MVC
+#### 4.1.2 Agera
 
-- MVP
+### 4.2 主流开源库
 
-- MVVM
+#### 4.2.1 快速开发
 
-- Flux
+* Android Annotation
+* ButterKnife
 
-- Clean Architecture
+#### 4.2.2 Views
 
-#### App框架
+* 太多
 
-- 分包
+#### 4.2.3 HTTP模型
 
-- 分层
+* Retrofit
+* OkHttp
+* Volley
 
-#### 设计模式
+#### 4.2.4 图片处理
 
-- OOD原则
+* Glide
+* Fresco
+* Picasso
+* UIL
 
-- 常用设计模式运用
+#### 4.2.5 依赖注入
 
-### ART&Dalvik
+* Dagger2
 
-#### AOT compilation
+#### 4.2.6 数据库
 
-#### GC
+* ORMLite
+* GreenDAO
+* Realm
+* Sugar
 
-#### Bytecode&.Dex
+#### 4.2.7 辅助
 
-### 自动化测试
+* Logger
+* LeakCanary
+* DbInspector
 
-#### monkey/monkey runner
-
-#### UIAutomator
-
-#### Espresso
-
-#### Robotium
-
-## 扩展学习
-
-### 响应式编程
-
-#### Rx
-
-- RxJava
-
-- RxAndroid
-
-- RxBinding
-
-#### Agera
-
-### 主流开源库
-
-#### 快速开发
-
-- Android Annotation
-
-- ButterKnife
-
-#### Views
-
-- 太多
-
-#### HTTP模型
-
-- Retrofit
-
-- OkHttp
-
-- Volley
-
-#### 图片处理
-
-- Glide
-
-- Fresco
-
-- Picasso
-
-#### 依赖注入
-
-- Dagger2
-
-#### 数据库
-
-- ORMLite
-
-- GreenDAO
-
-- Realm
-
-- Sugar
-
-#### 辅助
-
-- Logger
-
-- LeakCanary
-
-- DbInspector
 
 
